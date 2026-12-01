@@ -341,7 +341,7 @@
 
                 <div class="ref__panel" id="ref-themes" role="tabpanel" aria-labelledby="tab-themes">
                     <h3>Themes</h3>
-                    <p>A theme is a set of colours plus the modules that use them. Load it before the main entry point: on its own, a theme does not emit the spacing and position utilities (<a href="https://github.com/Cantilux/breakouts/issues/10">issue #10</a>).</p>
+                    <p>A theme is a set of colours plus the modules that use them. Load it before the main entry point; on its own, a theme emits the same layers as the full bundle.</p>
 <pre><code>@use 'pkg:breakouts/src/theme/chupa-pop' with ($accent: #0f766e);
 @use 'pkg:breakouts';</code></pre>
                     <ul class="bands bands--themes">

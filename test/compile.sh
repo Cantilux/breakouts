@@ -23,5 +23,9 @@ check() {
 check "@use 'breakouts' with (\$color-primary: red);" '--color-primary: red'
 check "@use 'breakouts/src/theme/chupa-pop'; @use 'breakouts' as *;" '--color-primary: #ecb838'
 check "@use 'breakouts/src/core'; @use 'breakouts/src/utilities';" '\.breakouts'
+for theme in chupa-pop medical tootsie-pop; do
+    check "@use 'breakouts/src/theme/$theme';" '^\.m-0 '
+    check "@use 'breakouts/src/theme/$theme';" '^\.position-relative '
+done
 
 echo "ok"
