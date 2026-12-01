@@ -12,7 +12,7 @@ $space-scale: (0: 0,
     6: 1.5rem,
     auto: auto) !default;
 
-$margin-properties: (m: margin,
+$-margin-properties: (m: margin,
     mt: margin-top,
     mr: margin-right,
     mb: margin-bottom,
@@ -20,7 +20,7 @@ $margin-properties: (m: margin,
     mx: (margin-left, margin-right),
     my: (margin-top, margin-bottom));
 
-$padding-properties: (
+$-padding-properties: (
     p: padding,
     pt: padding-top,
     pr: padding-right,
@@ -29,7 +29,7 @@ $padding-properties: (
     px: (padding-left, padding-right),
     py: (padding-top, padding-bottom));
 
-$padding-space-scale: map.remove($space-scale, auto);
+$-padding-space-scale: map.remove($space-scale, auto);
 
 @mixin generate-spacing-utilities($scale, $properties-map) {
 @each $name,
@@ -52,5 +52,5 @@ $value in $scale {
 }
 }
 
-@include generate-spacing-utilities($space-scale, $margin-properties);
-@include generate-spacing-utilities($padding-space-scale, $padding-properties);
+@include generate-spacing-utilities($space-scale, $-margin-properties);
+@include generate-spacing-utilities($-padding-space-scale, $-padding-properties);
