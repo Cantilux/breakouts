@@ -105,7 +105,9 @@ Defined in `src/base/_layout.scss`. Tracks, left to right:
 
 ## Tokens and color modes
 
-- Every Sass variable is `!default` and configurable through `@use ... with (...)`.
+- Every public Sass variable is `!default` and configurable through `@use ... with (...)`.
+  Generation details that are not meant to be configured (prefix maps, derived values) are
+  private (`$-name`), so they stay out of the public API.
 - `base/_color-tokens.scss` turns them into `--color-*` custom properties on `:root`, with
   overrides for `.dark`, `.light` and `prefers-color-scheme: dark` (only when neither class is
   set). Utilities and typography read only the custom properties, never the Sass variables.
