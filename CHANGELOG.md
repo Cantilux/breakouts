@@ -1,5 +1,12 @@
 # breakouts
 
+## 0.8.3
+
+### Patch Changes
+
+- 56990e6: `$margin-properties`, `$padding-properties` and `$padding-space-scale` in `base/spacing` are now private: they were never documented or configurable. The spacing classes are unchanged (#12).
+- ae66cbb: Themes now emit the spacing and position utilities too, so a theme loaded on its own gives the same layers as the full bundle (#10).
+
 ## 0.8.2
 
 ### Patch Changes
